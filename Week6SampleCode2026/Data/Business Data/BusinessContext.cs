@@ -28,7 +28,7 @@ namespace Week6SampleCode2026.Data.Business_Data
             // Hard code or use the configuration manager
             //var myconnectionstring = ConfigurationManager.ConnectionStrings["Rad301Week2Lab2023Connection"].ConnectionString;
 
-            var myconnectionstring = "Data Source = (localdb)\\MSSQLLocalDB; Initial Catalog = Week6SampleDB-PPOWELL-2026";
+            var myconnectionstring = "Data Source = (localdb)\\MSSQLLocalDB; Initial Catalog = Week6SampleDB-ppowell-2026";
             optionsBuilder.UseSqlServer(myconnectionstring)
               .LogTo(Console.WriteLine,
                      new[] { DbLoggerCategory.Database.Command.Name },

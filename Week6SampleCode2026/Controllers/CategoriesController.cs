@@ -21,9 +21,14 @@ namespace Week6SampleCode2026.Controllers
         private readonly RoleManager<IdentityRole> _roleManager;
         private readonly BusinessContext _context;
 
-        public CategoriesController(BusinessContext context)
+        public CategoriesController(BusinessContext context, 
+            SignInManager<IdentityUser> signInManager,
+            UserManager<IdentityUser> userManager, RoleManager<IdentityRole> roleManager)
         {
             _context = context;
+            _signinManager = signInManager;
+            _userManager = userManager;
+            _roleManager = roleManager;
         }
 
         // GET: Categories
